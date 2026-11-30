@@ -1,7 +1,7 @@
 {
- "generado": "2026-11-30T12:07:08.829Z",
- "hora": "2026-11-30T07:00",
- "lluvia_ahora": 1,
+ "generado": "2026-11-30T13:00:31.092Z",
+ "hora": "2026-11-30T08:00",
+ "lluvia_ahora": 0,
  "lluvia_3h": 1,
  "reportes": 11,
  "senales": {
@@ -15,8 +15,8 @@
   "sp": 1,
   "sp_cambio_3h": 0,
   "pres_cambio_3h": 2,
-  "u_m": 1.5,
-  "v_m": 2.598076,
+  "u_m": 1.02606,
+  "v_m": 2.819078,
   "tend_lluvia": 0
  },
  "lloviendo": null
