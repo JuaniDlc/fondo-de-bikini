@@ -1,12 +1,12 @@
 {
   "lluvia": {
-    "activa": false,
-    "enviado": "2026-11-29T23:20:35.365Z"
+    "activa": true,
+    "enviado": "2026-12-01T19:00:31.717Z"
   },
   "rayos": {
     "nivel": 2,
     "enviado": "2026-12-01T18:50:49.496Z",
     "avisada": true,
-    "ultimoRayo": "2026-12-01T18:50:17Z"
+    "ultimoRayo": "2026-12-01T19:00:23Z"
   }
 }
