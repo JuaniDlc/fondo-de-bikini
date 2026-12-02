@@ -6,7 +6,7 @@
   "rayos": {
     "nivel": 0,
     "enviado": "2026-12-02T02:00:33.680Z",
-    "avisada": true,
+    "avisada": false,
     "ultimoRayo": "2026-12-02T02:20:23Z"
   }
 }
