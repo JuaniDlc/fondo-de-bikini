@@ -4,9 +4,9 @@
     "enviado": "2026-12-01T23:50:22.610Z"
   },
   "rayos": {
-    "nivel": 0,
-    "enviado": "2026-12-02T02:00:33.680Z",
-    "avisada": false,
-    "ultimoRayo": "2026-12-02T02:20:23Z"
+    "nivel": 1,
+    "enviado": "2026-12-02T06:41:07.577Z",
+    "avisada": true,
+    "ultimoRayo": "2026-12-02T06:40:24Z"
   }
 }
