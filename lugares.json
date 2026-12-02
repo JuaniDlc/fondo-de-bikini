@@ -1,32 +1,32 @@
 {
- "generado": "2026-12-02T21:50:32.044Z",
+ "generado": "2026-12-02T22:00:39.387Z",
  "lugares": [
   {
    "nombre": "Aeropuerto",
    "usaRayos": true,
    "horas": [
     {
-     "hora": "2026-12-02T17:00",
-     "probabilidad": 2
-    },
-    {
      "hora": "2026-12-02T18:00",
-     "probabilidad": 12
+     "probabilidad": 15
     },
     {
      "hora": "2026-12-02T19:00",
-     "probabilidad": 10
+     "probabilidad": 20
     },
     {
      "hora": "2026-12-02T20:00",
-     "probabilidad": 4
+     "probabilidad": 8
     },
     {
      "hora": "2026-12-02T21:00",
-     "probabilidad": 2
+     "probabilidad": 4
     },
     {
      "hora": "2026-12-02T22:00",
+     "probabilidad": 2
+    },
+    {
+     "hora": "2026-12-02T23:00",
      "probabilidad": 2
     }
    ]
@@ -36,27 +36,27 @@
    "usaRayos": true,
    "horas": [
     {
-     "hora": "2026-12-02T17:00",
-     "probabilidad": 1
-    },
-    {
      "hora": "2026-12-02T18:00",
-     "probabilidad": 6
+     "probabilidad": 12
     },
     {
      "hora": "2026-12-02T19:00",
-     "probabilidad": 7
+     "probabilidad": 13
     },
     {
      "hora": "2026-12-02T20:00",
-     "probabilidad": 4
+     "probabilidad": 7
     },
     {
      "hora": "2026-12-02T21:00",
-     "probabilidad": 2
+     "probabilidad": 4
     },
     {
      "hora": "2026-12-02T22:00",
+     "probabilidad": 2
+    },
+    {
+     "hora": "2026-12-02T23:00",
      "probabilidad": 2
     }
    ]
@@ -66,16 +66,12 @@
    "usaRayos": true,
    "horas": [
     {
-     "hora": "2026-12-02T17:00",
-     "probabilidad": 2
-    },
-    {
      "hora": "2026-12-02T18:00",
      "probabilidad": 17
     },
     {
      "hora": "2026-12-02T19:00",
-     "probabilidad": 12
+     "probabilidad": 16
     },
     {
      "hora": "2026-12-02T20:00",
@@ -83,11 +79,15 @@
     },
     {
      "hora": "2026-12-02T21:00",
-     "probabilidad": 2
+     "probabilidad": 3
     },
     {
      "hora": "2026-12-02T22:00",
      "probabilidad": 1
+    },
+    {
+     "hora": "2026-12-02T23:00",
+     "probabilidad": 2
     }
    ]
   }
