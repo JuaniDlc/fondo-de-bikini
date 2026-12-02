@@ -1,25 +1,21 @@
 {
- "generado": "2026-12-02T19:30:45.676Z",
+ "generado": "2026-12-02T20:00:43.418Z",
  "lugares": [
   {
    "nombre": "Aeropuerto",
    "usaRayos": true,
    "horas": [
     {
-     "hora": "2026-12-02T15:00",
-     "probabilidad": 7
-    },
-    {
      "hora": "2026-12-02T16:00",
-     "probabilidad": 10
+     "probabilidad": 5
     },
     {
      "hora": "2026-12-02T17:00",
-     "probabilidad": 18
+     "probabilidad": 16
     },
     {
      "hora": "2026-12-02T18:00",
-     "probabilidad": 8
+     "probabilidad": 19
     },
     {
      "hora": "2026-12-02T19:00",
@@ -28,6 +24,10 @@
     {
      "hora": "2026-12-02T20:00",
      "probabilidad": 9
+    },
+    {
+     "hora": "2026-12-02T21:00",
+     "probabilidad": 6
     }
    ]
   },
@@ -36,12 +36,8 @@
    "usaRayos": true,
    "horas": [
     {
-     "hora": "2026-12-02T15:00",
-     "probabilidad": 2
-    },
-    {
      "hora": "2026-12-02T16:00",
-     "probabilidad": 3
+     "probabilidad": 2
     },
     {
      "hora": "2026-12-02T17:00",
@@ -49,15 +45,19 @@
     },
     {
      "hora": "2026-12-02T18:00",
-     "probabilidad": 8
+     "probabilidad": 7
     },
     {
      "hora": "2026-12-02T19:00",
-     "probabilidad": 10
+     "probabilidad": 9
     },
     {
      "hora": "2026-12-02T20:00",
      "probabilidad": 9
+    },
+    {
+     "hora": "2026-12-02T21:00",
+     "probabilidad": 6
     }
    ]
   },
@@ -66,12 +66,8 @@
    "usaRayos": true,
    "horas": [
     {
-     "hora": "2026-12-02T15:00",
-     "probabilidad": 3
-    },
-    {
      "hora": "2026-12-02T16:00",
-     "probabilidad": 3
+     "probabilidad": 2
     },
     {
      "hora": "2026-12-02T17:00",
@@ -79,15 +75,19 @@
     },
     {
      "hora": "2026-12-02T18:00",
-     "probabilidad": 9
+     "probabilidad": 7
     },
     {
      "hora": "2026-12-02T19:00",
-     "probabilidad": 10
+     "probabilidad": 9
     },
     {
      "hora": "2026-12-02T20:00",
      "probabilidad": 9
+    },
+    {
+     "hora": "2026-12-02T21:00",
+     "probabilidad": 6
     }
    ]
   }
