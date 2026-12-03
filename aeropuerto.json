@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-03T09:20:42.271Z",
- "hora": "2026-12-03T04:00",
+ "generado": "2026-12-03T10:00:35.905Z",
+ "hora": "2026-12-03T05:00",
  "lluvia_ahora": 0,
  "lluvia_3h": 0,
  "reportes": 8,
@@ -14,9 +14,9 @@
   "vis": 9.21034,
   "sp": 2,
   "sp_cambio_3h": 0,
-  "pres_cambio_3h": -1,
-  "u_m": 2,
-  "v_m": -3.464102,
+  "pres_cambio_3h": 0,
+  "u_m": 2.57115,
+  "v_m": -3.064178,
   "tend_lluvia": 0
  },
  "lloviendo": null
