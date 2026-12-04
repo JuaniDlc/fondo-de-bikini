@@ -1,14 +1,10 @@
 {
- "generado": "2026-12-04T02:50:36.661Z",
+ "generado": "2026-12-04T03:00:37.143Z",
  "lugares": [
   {
    "nombre": "Aeropuerto",
    "usaRayos": true,
    "horas": [
-    {
-     "hora": "2026-12-03T22:00",
-     "probabilidad": 2
-    },
     {
      "hora": "2026-12-03T23:00",
      "probabilidad": 0
@@ -19,7 +15,7 @@
     },
     {
      "hora": "2026-12-04T01:00",
-     "probabilidad": 10
+     "probabilidad": 9
     },
     {
      "hora": "2026-12-04T02:00",
@@ -28,6 +24,10 @@
     {
      "hora": "2026-12-04T03:00",
      "probabilidad": 27
+    },
+    {
+     "hora": "2026-12-04T04:00",
+     "probabilidad": 37
     }
    ]
   },
@@ -36,9 +36,35 @@
    "usaRayos": true,
    "horas": [
     {
-     "hora": "2026-12-03T22:00",
-     "probabilidad": 4
+     "hora": "2026-12-03T23:00",
+     "probabilidad": 3
     },
+    {
+     "hora": "2026-12-04T00:00",
+     "probabilidad": 5
+    },
+    {
+     "hora": "2026-12-04T01:00",
+     "probabilidad": 9
+    },
+    {
+     "hora": "2026-12-04T02:00",
+     "probabilidad": 22
+    },
+    {
+     "hora": "2026-12-04T03:00",
+     "probabilidad": 27
+    },
+    {
+     "hora": "2026-12-04T04:00",
+     "probabilidad": 36
+    }
+   ]
+  },
+  {
+   "nombre": "Lugar B",
+   "usaRayos": true,
+   "horas": [
     {
      "hora": "2026-12-03T23:00",
      "probabilidad": 4
@@ -58,36 +84,10 @@
     {
      "hora": "2026-12-04T03:00",
      "probabilidad": 27
-    }
-   ]
-  },
-  {
-   "nombre": "Lugar B",
-   "usaRayos": true,
-   "horas": [
-    {
-     "hora": "2026-12-03T22:00",
-     "probabilidad": 4
     },
     {
-     "hora": "2026-12-03T23:00",
-     "probabilidad": 4
-    },
-    {
-     "hora": "2026-12-04T00:00",
-     "probabilidad": 7
-    },
-    {
-     "hora": "2026-12-04T01:00",
-     "probabilidad": 10
-    },
-    {
-     "hora": "2026-12-04T02:00",
-     "probabilidad": 21
-    },
-    {
-     "hora": "2026-12-04T03:00",
-     "probabilidad": 27
+     "hora": "2026-12-04T04:00",
+     "probabilidad": 36
     }
    ]
   }
