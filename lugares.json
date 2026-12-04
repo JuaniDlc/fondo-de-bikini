@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T23:40:33.374Z",
+ "generado": "2026-12-04T23:50:37.215Z",
  "lugares": [
   {
    "nombre": "Aeropuerto",
@@ -7,23 +7,23 @@
    "horas": [
     {
      "hora": "2026-12-04T19:00",
-     "probabilidad": 12
+     "probabilidad": 10
     },
     {
      "hora": "2026-12-04T20:00",
-     "probabilidad": 37
+     "probabilidad": 35
     },
     {
      "hora": "2026-12-04T21:00",
-     "probabilidad": 58
+     "probabilidad": 61
     },
     {
      "hora": "2026-12-04T22:00",
-     "probabilidad": 78
+     "probabilidad": 81
     },
     {
      "hora": "2026-12-04T23:00",
-     "probabilidad": 74
+     "probabilidad": 75
     },
     {
      "hora": "2026-12-05T00:00",
@@ -37,27 +37,27 @@
    "horas": [
     {
      "hora": "2026-12-04T19:00",
-     "probabilidad": 20
+     "probabilidad": 18
     },
     {
      "hora": "2026-12-04T20:00",
-     "probabilidad": 45
+     "probabilidad": 50
     },
     {
      "hora": "2026-12-04T21:00",
-     "probabilidad": 68
-    },
-    {
-     "hora": "2026-12-04T22:00",
-     "probabilidad": 77
-    },
-    {
-     "hora": "2026-12-04T23:00",
      "probabilidad": 74
     },
     {
+     "hora": "2026-12-04T22:00",
+     "probabilidad": 82
+    },
+    {
+     "hora": "2026-12-04T23:00",
+     "probabilidad": 76
+    },
+    {
      "hora": "2026-12-05T00:00",
-     "probabilidad": 73
+     "probabilidad": 74
     }
    ]
   },
@@ -67,27 +67,27 @@
    "horas": [
     {
      "hora": "2026-12-04T19:00",
-     "probabilidad": 43
+     "probabilidad": 38
     },
     {
      "hora": "2026-12-04T20:00",
-     "probabilidad": 61
+     "probabilidad": 67
     },
     {
      "hora": "2026-12-04T21:00",
-     "probabilidad": 74
+     "probabilidad": 80
     },
     {
      "hora": "2026-12-04T22:00",
-     "probabilidad": 79
+     "probabilidad": 83
     },
     {
      "hora": "2026-12-04T23:00",
-     "probabilidad": 75
+     "probabilidad": 76
     },
     {
      "hora": "2026-12-05T00:00",
-     "probabilidad": 73
+     "probabilidad": 75
     }
    ]
   }
