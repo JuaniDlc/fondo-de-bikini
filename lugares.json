@@ -1,33 +1,33 @@
 {
- "generado": "2026-12-04T14:20:19.951Z",
+ "generado": "2026-12-04T14:30:38.291Z",
  "lugares": [
   {
    "nombre": "Aeropuerto",
-   "usaRayos": true,
+   "usaRayos": false,
    "horas": [
     {
      "hora": "2026-12-04T10:00",
-     "probabilidad": 17
+     "probabilidad": 100
     },
     {
      "hora": "2026-12-04T11:00",
-     "probabilidad": 11
+     "probabilidad": 65
     },
     {
      "hora": "2026-12-04T12:00",
-     "probabilidad": 6
+     "probabilidad": 27
     },
     {
      "hora": "2026-12-04T13:00",
-     "probabilidad": 19
+     "probabilidad": 16
     },
     {
      "hora": "2026-12-04T14:00",
-     "probabilidad": 14
+     "probabilidad": 19
     },
     {
      "hora": "2026-12-04T15:00",
-     "probabilidad": 27
+     "probabilidad": 36
     }
    ]
   },
@@ -37,27 +37,27 @@
    "horas": [
     {
      "hora": "2026-12-04T10:00",
-     "probabilidad": 24
+     "probabilidad": 92
     },
     {
      "hora": "2026-12-04T11:00",
-     "probabilidad": 27
+     "probabilidad": 70
     },
     {
      "hora": "2026-12-04T12:00",
-     "probabilidad": 25
+     "probabilidad": 54
     },
     {
      "hora": "2026-12-04T13:00",
-     "probabilidad": 18
+     "probabilidad": 35
     },
     {
      "hora": "2026-12-04T14:00",
-     "probabilidad": 14
+     "probabilidad": 26
     },
     {
      "hora": "2026-12-04T15:00",
-     "probabilidad": 28
+     "probabilidad": 41
     }
    ]
   },
@@ -67,27 +67,27 @@
    "horas": [
     {
      "hora": "2026-12-04T10:00",
-     "probabilidad": 22
+     "probabilidad": 89
     },
     {
      "hora": "2026-12-04T11:00",
-     "probabilidad": 24
+     "probabilidad": 66
     },
     {
      "hora": "2026-12-04T12:00",
-     "probabilidad": 24
+     "probabilidad": 51
     },
     {
      "hora": "2026-12-04T13:00",
-     "probabilidad": 19
+     "probabilidad": 36
     },
     {
      "hora": "2026-12-04T14:00",
-     "probabilidad": 14
+     "probabilidad": 26
     },
     {
      "hora": "2026-12-04T15:00",
-     "probabilidad": 27
+     "probabilidad": 41
     }
    ]
   }
