@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T15:00:33.605Z",
+ "generado": "2026-12-04T15:10:40.079Z",
  "lugares": [
   {
    "nombre": "Aeropuerto",
@@ -7,27 +7,27 @@
    "horas": [
     {
      "hora": "2026-12-04T11:00",
-     "probabilidad": 92
+     "probabilidad": 75
     },
     {
      "hora": "2026-12-04T12:00",
-     "probabilidad": 53
+     "probabilidad": 39
     },
     {
      "hora": "2026-12-04T13:00",
-     "probabilidad": 43
+     "probabilidad": 24
     },
     {
      "hora": "2026-12-04T14:00",
-     "probabilidad": 35
+     "probabilidad": 21
     },
     {
      "hora": "2026-12-04T15:00",
-     "probabilidad": 57
+     "probabilidad": 42
     },
     {
      "hora": "2026-12-04T16:00",
-     "probabilidad": 48
+     "probabilidad": 39
     }
    ]
   },
@@ -37,27 +37,27 @@
    "horas": [
     {
      "hora": "2026-12-04T11:00",
-     "probabilidad": 93
+     "probabilidad": 76
     },
     {
      "hora": "2026-12-04T12:00",
-     "probabilidad": 81
+     "probabilidad": 63
     },
     {
      "hora": "2026-12-04T13:00",
-     "probabilidad": 75
+     "probabilidad": 51
     },
     {
      "hora": "2026-12-04T14:00",
-     "probabilidad": 37
+     "probabilidad": 23
     },
     {
      "hora": "2026-12-04T15:00",
-     "probabilidad": 58
+     "probabilidad": 42
     },
     {
      "hora": "2026-12-04T16:00",
-     "probabilidad": 49
+     "probabilidad": 39
     }
    ]
   },
@@ -67,27 +67,27 @@
    "horas": [
     {
      "hora": "2026-12-04T11:00",
-     "probabilidad": 89
+     "probabilidad": 74
     },
     {
      "hora": "2026-12-04T12:00",
-     "probabilidad": 76
+     "probabilidad": 60
     },
     {
      "hora": "2026-12-04T13:00",
-     "probabilidad": 69
+     "probabilidad": 50
     },
     {
      "hora": "2026-12-04T14:00",
-     "probabilidad": 34
+     "probabilidad": 23
     },
     {
      "hora": "2026-12-04T15:00",
-     "probabilidad": 55
+     "probabilidad": 42
     },
     {
      "hora": "2026-12-04T16:00",
-     "probabilidad": 47
+     "probabilidad": 39
     }
    ]
   }
