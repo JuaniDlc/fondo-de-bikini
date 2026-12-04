@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-04T07:50:20Z",
+ "generado": "2026-12-04T08:00:37Z",
  "minutos": 10,
- "archivos": 28,
+ "archivos": 29,
  "radio_km": 60,
  "rayos": 0,
  "rayos_cerca": 0,
@@ -9,16 +9,16 @@
  "rumbo": null,
  "puntos": [],
  "modelo": {
-  "hasta": "2026-12-04T02:50",
+  "hasta": "2026-12-04T03:00",
   "version": "todos-20s",
   "rayos_15_1h": 0.0,
   "rayos_30_1h": 0.0,
   "rayos_60_1h": 0.0,
-  "rayos_100_1h": 3.433987,
-  "rayos_150_1h": 3.526361,
+  "rayos_100_1h": 3.295837,
+  "rayos_150_1h": 3.295837,
   "rayos_60_20m": 0.0,
-  "cercania_20m": 0.056451,
-  "cercania_1h": 0.125151,
-  "acercamiento": -0.0687
+  "cercania_20m": 0.130985,
+  "cercania_1h": 0.130985,
+  "acercamiento": 0.005834
  }
 }
