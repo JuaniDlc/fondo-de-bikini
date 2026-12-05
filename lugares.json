@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T20:00:43.594Z",
+ "generado": "2026-12-05T20:10:20.346Z",
  "lugares": [
   {
    "nombre": "Aeropuerto",
@@ -7,27 +7,27 @@
    "horas": [
     {
      "hora": "2026-12-05T16:00",
-     "probabilidad": 9
+     "probabilidad": 18
     },
     {
      "hora": "2026-12-05T17:00",
-     "probabilidad": 20
+     "probabilidad": 28
     },
     {
      "hora": "2026-12-05T18:00",
-     "probabilidad": 25
+     "probabilidad": 40
     },
     {
      "hora": "2026-12-05T19:00",
-     "probabilidad": 37
+     "probabilidad": 32
     },
     {
      "hora": "2026-12-05T20:00",
-     "probabilidad": 35
+     "probabilidad": 41
     },
     {
      "hora": "2026-12-05T21:00",
-     "probabilidad": 21
+     "probabilidad": 26
     }
    ]
   },
@@ -41,23 +41,23 @@
     },
     {
      "hora": "2026-12-05T17:00",
-     "probabilidad": 21
+     "probabilidad": 30
     },
     {
      "hora": "2026-12-05T18:00",
-     "probabilidad": 28
+     "probabilidad": 38
     },
     {
      "hora": "2026-12-05T19:00",
-     "probabilidad": 37
+     "probabilidad": 33
     },
     {
      "hora": "2026-12-05T20:00",
-     "probabilidad": 34
+     "probabilidad": 40
     },
     {
      "hora": "2026-12-05T21:00",
-     "probabilidad": 20
+     "probabilidad": 26
     }
    ]
   },
@@ -67,27 +67,27 @@
    "horas": [
     {
      "hora": "2026-12-05T16:00",
-     "probabilidad": 13
+     "probabilidad": 17
     },
     {
      "hora": "2026-12-05T17:00",
-     "probabilidad": 20
-    },
-    {
-     "hora": "2026-12-05T18:00",
-     "probabilidad": 29
-    },
-    {
-     "hora": "2026-12-05T19:00",
-     "probabilidad": 38
-    },
-    {
-     "hora": "2026-12-05T20:00",
      "probabilidad": 35
     },
     {
+     "hora": "2026-12-05T18:00",
+     "probabilidad": 43
+    },
+    {
+     "hora": "2026-12-05T19:00",
+     "probabilidad": 35
+    },
+    {
+     "hora": "2026-12-05T20:00",
+     "probabilidad": 42
+    },
+    {
      "hora": "2026-12-05T21:00",
-     "probabilidad": 21
+     "probabilidad": 27
     }
    ]
   }
