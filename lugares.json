@@ -1,21 +1,17 @@
 {
- "generado": "2026-12-06T12:00:31.153Z",
+ "generado": "2026-12-06T13:00:46.704Z",
  "lugares": [
   {
    "nombre": "Aeropuerto",
    "usaRayos": true,
    "horas": [
     {
-     "hora": "2026-12-06T08:00",
-     "probabilidad": 1
-    },
-    {
      "hora": "2026-12-06T09:00",
-     "probabilidad": 1
+     "probabilidad": 2
     },
     {
      "hora": "2026-12-06T10:00",
-     "probabilidad": 0
+     "probabilidad": 1
     },
     {
      "hora": "2026-12-06T11:00",
@@ -23,10 +19,14 @@
     },
     {
      "hora": "2026-12-06T12:00",
-     "probabilidad": 2
+     "probabilidad": 3
     },
     {
      "hora": "2026-12-06T13:00",
+     "probabilidad": 2
+    },
+    {
+     "hora": "2026-12-06T14:00",
      "probabilidad": 3
     }
    ]
@@ -36,16 +36,12 @@
    "usaRayos": true,
    "horas": [
     {
-     "hora": "2026-12-06T08:00",
-     "probabilidad": 1
-    },
-    {
      "hora": "2026-12-06T09:00",
      "probabilidad": 1
     },
     {
      "hora": "2026-12-06T10:00",
-     "probabilidad": 0
+     "probabilidad": 1
     },
     {
      "hora": "2026-12-06T11:00",
@@ -53,10 +49,14 @@
     },
     {
      "hora": "2026-12-06T12:00",
-     "probabilidad": 2
+     "probabilidad": 3
     },
     {
      "hora": "2026-12-06T13:00",
+     "probabilidad": 2
+    },
+    {
+     "hora": "2026-12-06T14:00",
      "probabilidad": 3
     }
    ]
@@ -66,16 +66,12 @@
    "usaRayos": true,
    "horas": [
     {
-     "hora": "2026-12-06T08:00",
-     "probabilidad": 1
-    },
-    {
      "hora": "2026-12-06T09:00",
      "probabilidad": 1
     },
     {
      "hora": "2026-12-06T10:00",
-     "probabilidad": 0
+     "probabilidad": 1
     },
     {
      "hora": "2026-12-06T11:00",
@@ -83,10 +79,14 @@
     },
     {
      "hora": "2026-12-06T12:00",
-     "probabilidad": 2
+     "probabilidad": 3
     },
     {
      "hora": "2026-12-06T13:00",
+     "probabilidad": 2
+    },
+    {
+     "hora": "2026-12-06T14:00",
      "probabilidad": 3
     }
    ]
