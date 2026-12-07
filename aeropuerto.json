@@ -1,12 +1,12 @@
 {
- "generado": "2026-12-07T08:00:32.710Z",
+ "generado": "2026-12-07T08:07:09.674Z",
  "hora": "2026-12-07T03:00",
  "lluvia_ahora": 0,
  "lluvia_3h": 0,
  "reportes": 8,
  "senales": {
-  "vc": 0,
-  "vc_3h": 0,
+  "vc": 1,
+  "vc_3h": 1,
   "ts": 0,
   "cb": 0,
   "techo": 9.392745,
