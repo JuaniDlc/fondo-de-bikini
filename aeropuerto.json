@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-07T22:07:22.787Z",
- "hora": "2026-12-07T17:00",
+ "generado": "2026-12-07T23:00:36.079Z",
+ "hora": "2026-12-07T18:00",
  "lluvia_ahora": 0,
  "lluvia_3h": 0,
  "reportes": 8,
@@ -12,9 +12,9 @@
   "techo": 9.903538,
   "base": 7.741099,
   "vis": 9.21034,
-  "sp": 8,
-  "sp_cambio_3h": 1,
-  "pres_cambio_3h": -2,
+  "sp": 9,
+  "sp_cambio_3h": 2,
+  "pres_cambio_3h": 0,
   "u_m": -2,
   "v_m": 3.464102,
   "tend_lluvia": 0
