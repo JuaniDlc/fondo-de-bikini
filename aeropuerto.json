@@ -1,23 +1,23 @@
 {
- "generado": "2026-12-09T13:07:09.804Z",
- "hora": "2026-12-09T08:00",
- "lluvia_ahora": 1,
+ "generado": "2026-12-09T14:00:30.234Z",
+ "hora": "2026-12-09T09:00",
+ "lluvia_ahora": 0,
  "lluvia_3h": 1,
  "reportes": 9,
  "senales": {
-  "vc": 0,
-  "vc_3h": 0,
-  "ts": 0,
+  "vc": 1,
+  "vc_3h": 1,
+  "ts": 1,
   "cb": 0,
   "techo": 7.601402,
   "base": 6.685861,
   "vis": 9.21034,
   "sp": 1,
-  "sp_cambio_3h": -2,
+  "sp_cambio_3h": -1,
   "pres_cambio_3h": 2,
-  "u_m": -1.5,
-  "v_m": -2.598076,
-  "tend_lluvia": 0
+  "u_m": -3.856726,
+  "v_m": -4.596267,
+  "tend_lluvia": 1
  },
  "lloviendo": null
 }
