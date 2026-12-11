@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T12:10:25.748Z",
+ "generado": "2026-12-11T12:40:27.221Z",
  "lugares": [
   {
    "nombre": "Aeropuerto",
@@ -7,19 +7,19 @@
    "horas": [
     {
      "hora": "2026-12-11T08:00",
-     "probabilidad": 55
+     "probabilidad": 50
     },
     {
      "hora": "2026-12-11T09:00",
-     "probabilidad": 31
+     "probabilidad": 28
     },
     {
      "hora": "2026-12-11T10:00",
-     "probabilidad": 10
+     "probabilidad": 8
     },
     {
      "hora": "2026-12-11T11:00",
-     "probabilidad": 10
+     "probabilidad": 9
     },
     {
      "hora": "2026-12-11T12:00",
@@ -27,7 +27,7 @@
     },
     {
      "hora": "2026-12-11T13:00",
-     "probabilidad": 7
+     "probabilidad": 6
     }
    ]
   },
@@ -37,15 +37,45 @@
    "horas": [
     {
      "hora": "2026-12-11T08:00",
-     "probabilidad": 72
+     "probabilidad": 71
     },
     {
      "hora": "2026-12-11T09:00",
-     "probabilidad": 43
+     "probabilidad": 39
     },
     {
      "hora": "2026-12-11T10:00",
-     "probabilidad": 15
+     "probabilidad": 14
+    },
+    {
+     "hora": "2026-12-11T11:00",
+     "probabilidad": 9
+    },
+    {
+     "hora": "2026-12-11T12:00",
+     "probabilidad": 4
+    },
+    {
+     "hora": "2026-12-11T13:00",
+     "probabilidad": 6
+    }
+   ]
+  },
+  {
+   "nombre": "Lugar B",
+   "usaRayos": true,
+   "horas": [
+    {
+     "hora": "2026-12-11T08:00",
+     "probabilidad": 73
+    },
+    {
+     "hora": "2026-12-11T09:00",
+     "probabilidad": 41
+    },
+    {
+     "hora": "2026-12-11T10:00",
+     "probabilidad": 14
     },
     {
      "hora": "2026-12-11T11:00",
@@ -57,37 +87,7 @@
     },
     {
      "hora": "2026-12-11T13:00",
-     "probabilidad": 7
-    }
-   ]
-  },
-  {
-   "nombre": "Lugar B",
-   "usaRayos": true,
-   "horas": [
-    {
-     "hora": "2026-12-11T08:00",
-     "probabilidad": 75
-    },
-    {
-     "hora": "2026-12-11T09:00",
-     "probabilidad": 47
-    },
-    {
-     "hora": "2026-12-11T10:00",
-     "probabilidad": 17
-    },
-    {
-     "hora": "2026-12-11T11:00",
-     "probabilidad": 11
-    },
-    {
-     "hora": "2026-12-11T12:00",
-     "probabilidad": 4
-    },
-    {
-     "hora": "2026-12-11T13:00",
-     "probabilidad": 7
+     "probabilidad": 6
     }
    ]
   }
