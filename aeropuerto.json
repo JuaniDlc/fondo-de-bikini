@@ -1,41 +1,23 @@
 {
- "generado": "2026-12-13T11:40:41.047Z",
- "hora": "2026-12-13T06:00",
+ "generado": "2026-12-13T12:00:30.099Z",
+ "hora": "2026-12-13T07:00",
  "lluvia_ahora": 1,
  "lluvia_3h": 1,
  "reportes": 11,
  "senales": {
   "vc": 0,
   "vc_3h": 0,
-  "ts": 1,
-  "cb": 1,
+  "ts": 0,
+  "cb": 0,
   "techo": 7.601402,
   "base": 6.398595,
-  "vis": 8.2943,
+  "vis": 9.21034,
   "sp": 1,
   "sp_cambio_3h": -1,
   "pres_cambio_3h": 1,
-  "u_m": -2.023717,
-  "v_m": -3.042119,
-  "tend_lluvia": 1
+  "u_m": 0,
+  "v_m": -2.5,
+  "tend_lluvia": 0
  },
- "lloviendo": {
-  "hora": "2026-12-13T07:00",
-  "desde": "06:35",
-  "senales": {
-   "vc": 0,
-   "vc_3h": 0,
-   "ts": 0,
-   "cb": 0,
-   "techo": 7.601402,
-   "base": 6.398595,
-   "vis": 9.21034,
-   "sp": 1,
-   "sp_cambio_3h": -1,
-   "pres_cambio_3h": 1,
-   "u_m": 0,
-   "v_m": 0,
-   "tend_lluvia": 0
-  }
- }
+ "lloviendo": null
 }
