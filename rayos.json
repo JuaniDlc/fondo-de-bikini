@@ -1,35 +1,24 @@
 {
- "generado": "2026-12-13T12:40:30Z",
+ "generado": "2026-12-13T12:50:21Z",
  "minutos": 10,
- "archivos": 29,
+ "archivos": 28,
  "radio_km": 60,
- "rayos": 2,
+ "rayos": 0,
  "rayos_cerca": 0,
- "mas_cercano_km": 53.9,
- "rumbo": "oeste",
- "puntos": [
-  [
-   53.2,
-   259,
-   1
-  ],
-  [
-   56.3,
-   255,
-   1
-  ]
- ],
+ "mas_cercano_km": null,
+ "rumbo": null,
+ "puntos": [],
  "modelo": {
-  "hasta": "2026-12-13T07:40",
+  "hasta": "2026-12-13T07:50",
   "version": "todos-20s",
   "rayos_15_1h": 0.0,
   "rayos_30_1h": 0.0,
   "rayos_60_1h": 1.098612,
-  "rayos_100_1h": 5.594711,
-  "rayos_150_1h": 6.586172,
+  "rayos_100_1h": 5.308268,
+  "rayos_150_1h": 6.514713,
   "rayos_60_20m": 1.098612,
   "cercania_20m": 0.165643,
   "cercania_1h": 0.165643,
-  "acercamiento": 0.038993
+  "acercamiento": 0.038571
  }
 }
