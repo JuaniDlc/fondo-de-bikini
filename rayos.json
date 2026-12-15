@@ -1,15 +1,21 @@
 {
- "generado": "2026-12-15T08:50:15Z",
+ "generado": "2026-12-15T09:00:35Z",
  "minutos": 10,
  "archivos": 29,
  "radio_km": 60,
- "rayos": 0,
+ "rayos": 1,
  "rayos_cerca": 0,
- "mas_cercano_km": null,
- "rumbo": null,
- "puntos": [],
+ "mas_cercano_km": 50.5,
+ "rumbo": "noreste",
+ "puntos": [
+  [
+   50.3,
+   59,
+   1
+  ]
+ ],
  "modelo": {
-  "hasta": "2026-12-15T03:50",
+  "hasta": "2026-12-15T04:00",
   "version": "todos-20s",
   "rayos_15_1h": 0.0,
   "rayos_30_1h": 0.0,
