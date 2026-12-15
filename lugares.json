@@ -1,25 +1,21 @@
 {
- "generado": "2026-12-15T17:40:30.225Z",
+ "generado": "2026-12-15T18:00:43.252Z",
  "lugares": [
   {
    "nombre": "Aeropuerto",
    "usaRayos": true,
    "horas": [
     {
-     "hora": "2026-12-15T13:00",
+     "hora": "2026-12-15T14:00",
      "probabilidad": 2
     },
     {
-     "hora": "2026-12-15T14:00",
-     "probabilidad": 3
-    },
-    {
      "hora": "2026-12-15T15:00",
-     "probabilidad": 11
+     "probabilidad": 10
     },
     {
      "hora": "2026-12-15T16:00",
-     "probabilidad": 12
+     "probabilidad": 19
     },
     {
      "hora": "2026-12-15T17:00",
@@ -27,7 +23,11 @@
     },
     {
      "hora": "2026-12-15T18:00",
-     "probabilidad": 15
+     "probabilidad": 14
+    },
+    {
+     "hora": "2026-12-15T19:00",
+     "probabilidad": 18
     }
    ]
   },
@@ -36,12 +36,8 @@
    "usaRayos": true,
    "horas": [
     {
-     "hora": "2026-12-15T13:00",
-     "probabilidad": 3
-    },
-    {
      "hora": "2026-12-15T14:00",
-     "probabilidad": 4
+     "probabilidad": 2
     },
     {
      "hora": "2026-12-15T15:00",
@@ -49,7 +45,7 @@
     },
     {
      "hora": "2026-12-15T16:00",
-     "probabilidad": 12
+     "probabilidad": 11
     },
     {
      "hora": "2026-12-15T17:00",
@@ -57,7 +53,11 @@
     },
     {
      "hora": "2026-12-15T18:00",
-     "probabilidad": 15
+     "probabilidad": 14
+    },
+    {
+     "hora": "2026-12-15T19:00",
+     "probabilidad": 18
     }
    ]
   },
@@ -66,12 +66,8 @@
    "usaRayos": true,
    "horas": [
     {
-     "hora": "2026-12-15T13:00",
-     "probabilidad": 3
-    },
-    {
      "hora": "2026-12-15T14:00",
-     "probabilidad": 4
+     "probabilidad": 2
     },
     {
      "hora": "2026-12-15T15:00",
@@ -79,7 +75,7 @@
     },
     {
      "hora": "2026-12-15T16:00",
-     "probabilidad": 12
+     "probabilidad": 11
     },
     {
      "hora": "2026-12-15T17:00",
@@ -87,7 +83,11 @@
     },
     {
      "hora": "2026-12-15T18:00",
-     "probabilidad": 15
+     "probabilidad": 14
+    },
+    {
+     "hora": "2026-12-15T19:00",
+     "probabilidad": 18
     }
    ]
   }
