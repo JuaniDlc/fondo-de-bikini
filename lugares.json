@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T07:00:33.163Z",
+ "generado": "2026-12-15T07:20:29.776Z",
  "lugares": [
   {
    "nombre": "Aeropuerto",
@@ -37,7 +37,7 @@
    "horas": [
     {
      "hora": "2026-12-15T03:00",
-     "probabilidad": 5
+     "probabilidad": 2
     },
     {
      "hora": "2026-12-15T04:00",
@@ -45,7 +45,7 @@
     },
     {
      "hora": "2026-12-15T05:00",
-     "probabilidad": 4
+     "probabilidad": 3
     },
     {
      "hora": "2026-12-15T06:00",
@@ -67,7 +67,7 @@
    "horas": [
     {
      "hora": "2026-12-15T03:00",
-     "probabilidad": 3
+     "probabilidad": 2
     },
     {
      "hora": "2026-12-15T04:00",
