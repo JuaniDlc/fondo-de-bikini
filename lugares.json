@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T10:10:27.511Z",
+ "generado": "2026-12-16T10:30:46.509Z",
  "lugares": [
   {
    "nombre": "Aeropuerto",
@@ -7,15 +7,15 @@
    "horas": [
     {
      "hora": "2026-12-16T06:00",
-     "probabilidad": 48
+     "probabilidad": 51
     },
     {
      "hora": "2026-12-16T07:00",
-     "probabilidad": 56
+     "probabilidad": 60
     },
     {
      "hora": "2026-12-16T08:00",
-     "probabilidad": 37
+     "probabilidad": 38
     },
     {
      "hora": "2026-12-16T09:00",
@@ -23,7 +23,7 @@
     },
     {
      "hora": "2026-12-16T10:00",
-     "probabilidad": 9
+     "probabilidad": 8
     },
     {
      "hora": "2026-12-16T11:00",
@@ -37,7 +37,37 @@
    "horas": [
     {
      "hora": "2026-12-16T06:00",
-     "probabilidad": 32
+     "probabilidad": 34
+    },
+    {
+     "hora": "2026-12-16T07:00",
+     "probabilidad": 47
+    },
+    {
+     "hora": "2026-12-16T08:00",
+     "probabilidad": 36
+    },
+    {
+     "hora": "2026-12-16T09:00",
+     "probabilidad": 18
+    },
+    {
+     "hora": "2026-12-16T10:00",
+     "probabilidad": 8
+    },
+    {
+     "hora": "2026-12-16T11:00",
+     "probabilidad": 8
+    }
+   ]
+  },
+  {
+   "nombre": "Lugar B",
+   "usaRayos": true,
+   "horas": [
+    {
+     "hora": "2026-12-16T06:00",
+     "probabilidad": 30
     },
     {
      "hora": "2026-12-16T07:00",
@@ -49,37 +79,7 @@
     },
     {
      "hora": "2026-12-16T09:00",
-     "probabilidad": 19
-    },
-    {
-     "hora": "2026-12-16T10:00",
-     "probabilidad": 9
-    },
-    {
-     "hora": "2026-12-16T11:00",
-     "probabilidad": 9
-    }
-   ]
-  },
-  {
-   "nombre": "Lugar B",
-   "usaRayos": true,
-   "horas": [
-    {
-     "hora": "2026-12-16T06:00",
-     "probabilidad": 20
-    },
-    {
-     "hora": "2026-12-16T07:00",
-     "probabilidad": 34
-    },
-    {
-     "hora": "2026-12-16T08:00",
-     "probabilidad": 35
-    },
-    {
-     "hora": "2026-12-16T09:00",
-     "probabilidad": 19
+     "probabilidad": 18
     },
     {
      "hora": "2026-12-16T10:00",
