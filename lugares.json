@@ -1,25 +1,21 @@
 {
- "generado": "2026-12-18T05:40:52.510Z",
+ "generado": "2026-12-18T06:00:42.456Z",
  "lugares": [
   {
    "nombre": "Aeropuerto",
-   "usaRayos": false,
+   "usaRayos": true,
    "horas": [
-    {
-     "hora": "2026-12-18T01:00",
-     "probabilidad": 100
-    },
     {
      "hora": "2026-12-18T02:00",
      "probabilidad": 99
     },
     {
      "hora": "2026-12-18T03:00",
-     "probabilidad": 94
+     "probabilidad": 95
     },
     {
      "hora": "2026-12-18T04:00",
-     "probabilidad": 91
+     "probabilidad": 92
     },
     {
      "hora": "2026-12-18T05:00",
@@ -28,6 +24,10 @@
     {
      "hora": "2026-12-18T06:00",
      "probabilidad": 72
+    },
+    {
+     "hora": "2026-12-18T07:00",
+     "probabilidad": 62
     }
    ]
   },
@@ -36,28 +36,28 @@
    "usaRayos": true,
    "horas": [
     {
-     "hora": "2026-12-18T01:00",
-     "probabilidad": 99
-    },
-    {
      "hora": "2026-12-18T02:00",
-     "probabilidad": 96
+     "probabilidad": 98
     },
     {
      "hora": "2026-12-18T03:00",
-     "probabilidad": 91
+     "probabilidad": 93
     },
     {
      "hora": "2026-12-18T04:00",
-     "probabilidad": 86
+     "probabilidad": 89
     },
     {
      "hora": "2026-12-18T05:00",
-     "probabilidad": 74
+     "probabilidad": 83
     },
     {
      "hora": "2026-12-18T06:00",
-     "probabilidad": 69
+     "probabilidad": 71
+    },
+    {
+     "hora": "2026-12-18T07:00",
+     "probabilidad": 62
     }
    ]
   },
@@ -66,12 +66,8 @@
    "usaRayos": true,
    "horas": [
     {
-     "hora": "2026-12-18T01:00",
-     "probabilidad": 99
-    },
-    {
      "hora": "2026-12-18T02:00",
-     "probabilidad": 96
+     "probabilidad": 97
     },
     {
      "hora": "2026-12-18T03:00",
@@ -83,11 +79,15 @@
     },
     {
      "hora": "2026-12-18T05:00",
-     "probabilidad": 77
+     "probabilidad": 81
     },
     {
      "hora": "2026-12-18T06:00",
-     "probabilidad": 72
+     "probabilidad": 71
+    },
+    {
+     "hora": "2026-12-18T07:00",
+     "probabilidad": 63
     }
    ]
   }
