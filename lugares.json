@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T22:20:45.056Z",
+ "generado": "2026-12-19T22:31:01.844Z",
  "lugares": [
   {
    "nombre": "Aeropuerto",
@@ -11,7 +11,7 @@
     },
     {
      "hora": "2026-12-19T19:00",
-     "probabilidad": 20
+     "probabilidad": 18
     },
     {
      "hora": "2026-12-19T20:00",
@@ -23,11 +23,11 @@
     },
     {
      "hora": "2026-12-19T22:00",
-     "probabilidad": 35
+     "probabilidad": 36
     },
     {
      "hora": "2026-12-19T23:00",
-     "probabilidad": 34
+     "probabilidad": 37
     }
    ]
   },
@@ -37,11 +37,41 @@
    "horas": [
     {
      "hora": "2026-12-19T18:00",
-     "probabilidad": 6
+     "probabilidad": 4
     },
     {
      "hora": "2026-12-19T19:00",
-     "probabilidad": 14
+     "probabilidad": 10
+    },
+    {
+     "hora": "2026-12-19T20:00",
+     "probabilidad": 30
+    },
+    {
+     "hora": "2026-12-19T21:00",
+     "probabilidad": 36
+    },
+    {
+     "hora": "2026-12-19T22:00",
+     "probabilidad": 37
+    },
+    {
+     "hora": "2026-12-19T23:00",
+     "probabilidad": 37
+    }
+   ]
+  },
+  {
+   "nombre": "Lugar B",
+   "usaRayos": true,
+   "horas": [
+    {
+     "hora": "2026-12-19T18:00",
+     "probabilidad": 5
+    },
+    {
+     "hora": "2026-12-19T19:00",
+     "probabilidad": 12
     },
     {
      "hora": "2026-12-19T20:00",
@@ -53,41 +83,11 @@
     },
     {
      "hora": "2026-12-19T22:00",
-     "probabilidad": 35
-    },
-    {
-     "hora": "2026-12-19T23:00",
-     "probabilidad": 35
-    }
-   ]
-  },
-  {
-   "nombre": "Lugar B",
-   "usaRayos": true,
-   "horas": [
-    {
-     "hora": "2026-12-19T18:00",
-     "probabilidad": 6
-    },
-    {
-     "hora": "2026-12-19T19:00",
-     "probabilidad": 15
-    },
-    {
-     "hora": "2026-12-19T20:00",
-     "probabilidad": 35
-    },
-    {
-     "hora": "2026-12-19T21:00",
      "probabilidad": 38
     },
     {
-     "hora": "2026-12-19T22:00",
-     "probabilidad": 36
-    },
-    {
      "hora": "2026-12-19T23:00",
-     "probabilidad": 35
+     "probabilidad": 37
     }
    ]
   }
