@@ -1,25 +1,21 @@
 {
- "generado": "2026-12-21T18:50:30.458Z",
+ "generado": "2026-12-21T19:00:33.163Z",
  "lugares": [
   {
    "nombre": "Aeropuerto",
    "usaRayos": true,
    "horas": [
     {
-     "hora": "2026-12-21T14:00",
+     "hora": "2026-12-21T15:00",
      "probabilidad": 5
     },
     {
-     "hora": "2026-12-21T15:00",
-     "probabilidad": 7
-    },
-    {
      "hora": "2026-12-21T16:00",
-     "probabilidad": 13
+     "probabilidad": 10
     },
     {
      "hora": "2026-12-21T17:00",
-     "probabilidad": 18
+     "probabilidad": 16
     },
     {
      "hora": "2026-12-21T18:00",
@@ -28,6 +24,10 @@
     {
      "hora": "2026-12-21T19:00",
      "probabilidad": 35
+    },
+    {
+     "hora": "2026-12-21T20:00",
+     "probabilidad": 40
     }
    ]
   },
@@ -36,20 +36,16 @@
    "usaRayos": true,
    "horas": [
     {
-     "hora": "2026-12-21T14:00",
-     "probabilidad": 4
-    },
-    {
      "hora": "2026-12-21T15:00",
-     "probabilidad": 6
+     "probabilidad": 5
     },
     {
      "hora": "2026-12-21T16:00",
-     "probabilidad": 14
+     "probabilidad": 12
     },
     {
      "hora": "2026-12-21T17:00",
-     "probabilidad": 18
+     "probabilidad": 16
     },
     {
      "hora": "2026-12-21T18:00",
@@ -58,6 +54,10 @@
     {
      "hora": "2026-12-21T19:00",
      "probabilidad": 35
+    },
+    {
+     "hora": "2026-12-21T20:00",
+     "probabilidad": 40
     }
    ]
   },
@@ -66,20 +66,16 @@
    "usaRayos": true,
    "horas": [
     {
-     "hora": "2026-12-21T14:00",
+     "hora": "2026-12-21T15:00",
      "probabilidad": 5
     },
     {
-     "hora": "2026-12-21T15:00",
-     "probabilidad": 8
-    },
-    {
      "hora": "2026-12-21T16:00",
-     "probabilidad": 15
+     "probabilidad": 12
     },
     {
      "hora": "2026-12-21T17:00",
-     "probabilidad": 20
+     "probabilidad": 16
     },
     {
      "hora": "2026-12-21T18:00",
@@ -88,6 +84,10 @@
     {
      "hora": "2026-12-21T19:00",
      "probabilidad": 35
+    },
+    {
+     "hora": "2026-12-21T20:00",
+     "probabilidad": 40
     }
    ]
   }
