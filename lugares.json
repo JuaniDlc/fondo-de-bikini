@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T01:00:42.936Z",
+ "generado": "2026-12-22T01:10:42.449Z",
  "lugares": [
   {
    "nombre": "Aeropuerto",
@@ -7,27 +7,27 @@
    "horas": [
     {
      "hora": "2026-12-21T21:00",
-     "probabilidad": 36
+     "probabilidad": 21
     },
     {
      "hora": "2026-12-21T22:00",
-     "probabilidad": 48
+     "probabilidad": 22
     },
     {
      "hora": "2026-12-21T23:00",
-     "probabilidad": 39
+     "probabilidad": 27
     },
     {
      "hora": "2026-12-22T00:00",
-     "probabilidad": 38
+     "probabilidad": 35
     },
     {
      "hora": "2026-12-22T01:00",
-     "probabilidad": 51
+     "probabilidad": 46
     },
     {
      "hora": "2026-12-22T02:00",
-     "probabilidad": 47
+     "probabilidad": 48
     }
    ]
   },
@@ -37,27 +37,27 @@
    "horas": [
     {
      "hora": "2026-12-21T21:00",
-     "probabilidad": 48
+     "probabilidad": 25
     },
     {
      "hora": "2026-12-21T22:00",
-     "probabilidad": 45
+     "probabilidad": 37
     },
     {
      "hora": "2026-12-21T23:00",
-     "probabilidad": 38
+     "probabilidad": 32
     },
     {
      "hora": "2026-12-22T00:00",
-     "probabilidad": 39
+     "probabilidad": 35
     },
     {
      "hora": "2026-12-22T01:00",
-     "probabilidad": 51
+     "probabilidad": 48
     },
     {
      "hora": "2026-12-22T02:00",
-     "probabilidad": 47
+     "probabilidad": 49
     }
    ]
   },
@@ -67,27 +67,27 @@
    "horas": [
     {
      "hora": "2026-12-21T21:00",
-     "probabilidad": 42
+     "probabilidad": 21
     },
     {
      "hora": "2026-12-21T22:00",
-     "probabilidad": 39
+     "probabilidad": 30
     },
     {
      "hora": "2026-12-21T23:00",
-     "probabilidad": 35
+     "probabilidad": 27
     },
     {
      "hora": "2026-12-22T00:00",
-     "probabilidad": 38
+     "probabilidad": 30
     },
     {
      "hora": "2026-12-22T01:00",
-     "probabilidad": 51
+     "probabilidad": 47
     },
     {
      "hora": "2026-12-22T02:00",
-     "probabilidad": 47
+     "probabilidad": 48
     }
    ]
   }
