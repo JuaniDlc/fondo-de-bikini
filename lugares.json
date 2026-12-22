@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T19:10:27.374Z",
+ "generado": "2026-12-22T19:21:03.730Z",
  "lugares": [
   {
    "nombre": "Aeropuerto",
@@ -15,15 +15,15 @@
     },
     {
      "hora": "2026-12-22T17:00",
-     "probabilidad": 33
+     "probabilidad": 36
     },
     {
      "hora": "2026-12-22T18:00",
-     "probabilidad": 58
+     "probabilidad": 63
     },
     {
      "hora": "2026-12-22T19:00",
-     "probabilidad": 70
+     "probabilidad": 71
     },
     {
      "hora": "2026-12-22T20:00",
@@ -37,23 +37,23 @@
    "horas": [
     {
      "hora": "2026-12-22T15:00",
-     "probabilidad": 35
+     "probabilidad": 32
     },
     {
      "hora": "2026-12-22T16:00",
-     "probabilidad": 33
+     "probabilidad": 34
     },
     {
      "hora": "2026-12-22T17:00",
-     "probabilidad": 45
+     "probabilidad": 49
     },
     {
      "hora": "2026-12-22T18:00",
-     "probabilidad": 57
+     "probabilidad": 63
     },
     {
      "hora": "2026-12-22T19:00",
-     "probabilidad": 70
+     "probabilidad": 71
     },
     {
      "hora": "2026-12-22T20:00",
@@ -67,27 +67,27 @@
    "horas": [
     {
      "hora": "2026-12-22T15:00",
-     "probabilidad": 37
+     "probabilidad": 30
     },
     {
      "hora": "2026-12-22T16:00",
-     "probabilidad": 37
+     "probabilidad": 31
     },
     {
      "hora": "2026-12-22T17:00",
-     "probabilidad": 48
+     "probabilidad": 49
     },
     {
      "hora": "2026-12-22T18:00",
-     "probabilidad": 60
+     "probabilidad": 63
     },
     {
      "hora": "2026-12-22T19:00",
-     "probabilidad": 71
+     "probabilidad": 72
     },
     {
      "hora": "2026-12-22T20:00",
-     "probabilidad": 58
+     "probabilidad": 59
     }
    ]
   }
