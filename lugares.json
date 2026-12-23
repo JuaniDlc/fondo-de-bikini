@@ -1,32 +1,32 @@
 {
- "generado": "2026-12-23T19:40:37.639Z",
+ "generado": "2026-12-23T20:00:53.552Z",
  "lugares": [
   {
    "nombre": "Aeropuerto",
    "usaRayos": true,
    "horas": [
     {
-     "hora": "2026-12-23T15:00",
-     "probabilidad": 0
-    },
-    {
      "hora": "2026-12-23T16:00",
      "probabilidad": 0
     },
     {
      "hora": "2026-12-23T17:00",
-     "probabilidad": 2
+     "probabilidad": 1
     },
     {
      "hora": "2026-12-23T18:00",
-     "probabilidad": 5
+     "probabilidad": 3
     },
     {
      "hora": "2026-12-23T19:00",
-     "probabilidad": 6
+     "probabilidad": 5
     },
     {
      "hora": "2026-12-23T20:00",
+     "probabilidad": 8
+    },
+    {
+     "hora": "2026-12-23T21:00",
      "probabilidad": 7
     }
    ]
@@ -36,12 +36,8 @@
    "usaRayos": true,
    "horas": [
     {
-     "hora": "2026-12-23T15:00",
-     "probabilidad": 1
-    },
-    {
      "hora": "2026-12-23T16:00",
-     "probabilidad": 2
+     "probabilidad": 1
     },
     {
      "hora": "2026-12-23T17:00",
@@ -49,14 +45,18 @@
     },
     {
      "hora": "2026-12-23T18:00",
-     "probabilidad": 6
+     "probabilidad": 5
     },
     {
      "hora": "2026-12-23T19:00",
-     "probabilidad": 6
+     "probabilidad": 5
     },
     {
      "hora": "2026-12-23T20:00",
+     "probabilidad": 8
+    },
+    {
+     "hora": "2026-12-23T21:00",
      "probabilidad": 7
     }
    ]
@@ -66,12 +66,8 @@
    "usaRayos": true,
    "horas": [
     {
-     "hora": "2026-12-23T15:00",
-     "probabilidad": 1
-    },
-    {
      "hora": "2026-12-23T16:00",
-     "probabilidad": 2
+     "probabilidad": 1
     },
     {
      "hora": "2026-12-23T17:00",
@@ -79,15 +75,19 @@
     },
     {
      "hora": "2026-12-23T18:00",
-     "probabilidad": 6
+     "probabilidad": 5
     },
     {
      "hora": "2026-12-23T19:00",
-     "probabilidad": 6
+     "probabilidad": 5
     },
     {
      "hora": "2026-12-23T20:00",
-     "probabilidad": 7
+     "probabilidad": 8
+    },
+    {
+     "hora": "2026-12-23T21:00",
+     "probabilidad": 8
     }
    ]
   }
