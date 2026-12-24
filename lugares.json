@@ -1,8 +1,38 @@
 {
- "generado": "2026-12-24T19:20:33.798Z",
+ "generado": "2026-12-24T19:30:26.135Z",
  "lugares": [
   {
    "nombre": "Aeropuerto",
+   "usaRayos": true,
+   "horas": [
+    {
+     "hora": "2026-12-24T15:00",
+     "probabilidad": 2
+    },
+    {
+     "hora": "2026-12-24T16:00",
+     "probabilidad": 22
+    },
+    {
+     "hora": "2026-12-24T17:00",
+     "probabilidad": 36
+    },
+    {
+     "hora": "2026-12-24T18:00",
+     "probabilidad": 30
+    },
+    {
+     "hora": "2026-12-24T19:00",
+     "probabilidad": 26
+    },
+    {
+     "hora": "2026-12-24T20:00",
+     "probabilidad": 45
+    }
+   ]
+  },
+  {
+   "nombre": "Lugar A",
    "usaRayos": true,
    "horas": [
     {
@@ -15,7 +45,7 @@
     },
     {
      "hora": "2026-12-24T17:00",
-     "probabilidad": 31
+     "probabilidad": 24
     },
     {
      "hora": "2026-12-24T18:00",
@@ -23,41 +53,11 @@
     },
     {
      "hora": "2026-12-24T19:00",
-     "probabilidad": 25
+     "probabilidad": 26
     },
     {
      "hora": "2026-12-24T20:00",
-     "probabilidad": 44
-    }
-   ]
-  },
-  {
-   "nombre": "Lugar A",
-   "usaRayos": true,
-   "horas": [
-    {
-     "hora": "2026-12-24T15:00",
-     "probabilidad": 3
-    },
-    {
-     "hora": "2026-12-24T16:00",
-     "probabilidad": 19
-    },
-    {
-     "hora": "2026-12-24T17:00",
-     "probabilidad": 27
-    },
-    {
-     "hora": "2026-12-24T18:00",
-     "probabilidad": 32
-    },
-    {
-     "hora": "2026-12-24T19:00",
-     "probabilidad": 25
-    },
-    {
-     "hora": "2026-12-24T20:00",
-     "probabilidad": 44
+     "probabilidad": 45
     }
    ]
   },
@@ -71,23 +71,23 @@
     },
     {
      "hora": "2026-12-24T16:00",
-     "probabilidad": 22
+     "probabilidad": 18
     },
     {
      "hora": "2026-12-24T17:00",
-     "probabilidad": 30
+     "probabilidad": 27
     },
     {
      "hora": "2026-12-24T18:00",
-     "probabilidad": 34
+     "probabilidad": 31
     },
     {
      "hora": "2026-12-24T19:00",
-     "probabilidad": 26
+     "probabilidad": 27
     },
     {
      "hora": "2026-12-24T20:00",
-     "probabilidad": 44
+     "probabilidad": 46
     }
    ]
   }
