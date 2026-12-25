@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T23:00:47.799Z",
+ "generado": "2026-12-25T23:10:45.588Z",
  "lugares": [
   {
    "nombre": "Aeropuerto",
@@ -7,67 +7,7 @@
    "horas": [
     {
      "hora": "2026-12-25T19:00",
-     "probabilidad": 11
-    },
-    {
-     "hora": "2026-12-25T20:00",
-     "probabilidad": 4
-    },
-    {
-     "hora": "2026-12-25T21:00",
-     "probabilidad": 6
-    },
-    {
-     "hora": "2026-12-25T22:00",
-     "probabilidad": 4
-    },
-    {
-     "hora": "2026-12-25T23:00",
-     "probabilidad": 11
-    },
-    {
-     "hora": "2026-12-26T00:00",
-     "probabilidad": 13
-    }
-   ]
-  },
-  {
-   "nombre": "Lugar A",
-   "usaRayos": true,
-   "horas": [
-    {
-     "hora": "2026-12-25T19:00",
-     "probabilidad": 5
-    },
-    {
-     "hora": "2026-12-25T20:00",
-     "probabilidad": 2
-    },
-    {
-     "hora": "2026-12-25T21:00",
-     "probabilidad": 4
-    },
-    {
-     "hora": "2026-12-25T22:00",
-     "probabilidad": 5
-    },
-    {
-     "hora": "2026-12-25T23:00",
-     "probabilidad": 10
-    },
-    {
-     "hora": "2026-12-26T00:00",
      "probabilidad": 12
-    }
-   ]
-  },
-  {
-   "nombre": "Lugar B",
-   "usaRayos": true,
-   "horas": [
-    {
-     "hora": "2026-12-25T19:00",
-     "probabilidad": 5
     },
     {
      "hora": "2026-12-25T20:00",
@@ -79,15 +19,75 @@
     },
     {
      "hora": "2026-12-25T22:00",
-     "probabilidad": 5
+     "probabilidad": 3
     },
     {
      "hora": "2026-12-25T23:00",
-     "probabilidad": 10
+     "probabilidad": 6
     },
     {
      "hora": "2026-12-26T00:00",
-     "probabilidad": 13
+     "probabilidad": 8
+    }
+   ]
+  },
+  {
+   "nombre": "Lugar A",
+   "usaRayos": true,
+   "horas": [
+    {
+     "hora": "2026-12-25T19:00",
+     "probabilidad": 7
+    },
+    {
+     "hora": "2026-12-25T20:00",
+     "probabilidad": 3
+    },
+    {
+     "hora": "2026-12-25T21:00",
+     "probabilidad": 4
+    },
+    {
+     "hora": "2026-12-25T22:00",
+     "probabilidad": 3
+    },
+    {
+     "hora": "2026-12-25T23:00",
+     "probabilidad": 6
+    },
+    {
+     "hora": "2026-12-26T00:00",
+     "probabilidad": 8
+    }
+   ]
+  },
+  {
+   "nombre": "Lugar B",
+   "usaRayos": true,
+   "horas": [
+    {
+     "hora": "2026-12-25T19:00",
+     "probabilidad": 7
+    },
+    {
+     "hora": "2026-12-25T20:00",
+     "probabilidad": 3
+    },
+    {
+     "hora": "2026-12-25T21:00",
+     "probabilidad": 4
+    },
+    {
+     "hora": "2026-12-25T22:00",
+     "probabilidad": 3
+    },
+    {
+     "hora": "2026-12-25T23:00",
+     "probabilidad": 6
+    },
+    {
+     "hora": "2026-12-26T00:00",
+     "probabilidad": 8
     }
    ]
   }
