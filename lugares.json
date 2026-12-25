@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T10:11:08.322Z",
+ "generado": "2026-12-25T10:20:28.370Z",
  "lugares": [
   {
    "nombre": "Aeropuerto",
@@ -7,27 +7,27 @@
    "horas": [
     {
      "hora": "2026-12-25T06:00",
-     "probabilidad": 88
+     "probabilidad": 79
     },
     {
      "hora": "2026-12-25T07:00",
-     "probabilidad": 50
+     "probabilidad": 42
     },
     {
      "hora": "2026-12-25T08:00",
-     "probabilidad": 61
+     "probabilidad": 49
     },
     {
      "hora": "2026-12-25T09:00",
-     "probabilidad": 60
+     "probabilidad": 55
     },
     {
      "hora": "2026-12-25T10:00",
-     "probabilidad": 68
+     "probabilidad": 63
     },
     {
      "hora": "2026-12-25T11:00",
-     "probabilidad": 64
+     "probabilidad": 61
     }
    ]
   },
@@ -37,27 +37,27 @@
    "horas": [
     {
      "hora": "2026-12-25T06:00",
-     "probabilidad": 90
+     "probabilidad": 73
     },
     {
      "hora": "2026-12-25T07:00",
-     "probabilidad": 59
+     "probabilidad": 42
     },
     {
      "hora": "2026-12-25T08:00",
-     "probabilidad": 68
+     "probabilidad": 51
     },
     {
      "hora": "2026-12-25T09:00",
-     "probabilidad": 61
+     "probabilidad": 50
     },
     {
      "hora": "2026-12-25T10:00",
-     "probabilidad": 71
+     "probabilidad": 63
     },
     {
      "hora": "2026-12-25T11:00",
-     "probabilidad": 67
+     "probabilidad": 62
     }
    ]
   },
@@ -67,27 +67,27 @@
    "horas": [
     {
      "hora": "2026-12-25T06:00",
-     "probabilidad": 90
+     "probabilidad": 79
     },
     {
      "hora": "2026-12-25T07:00",
-     "probabilidad": 61
+     "probabilidad": 47
     },
     {
      "hora": "2026-12-25T08:00",
-     "probabilidad": 67
+     "probabilidad": 52
     },
     {
      "hora": "2026-12-25T09:00",
-     "probabilidad": 61
+     "probabilidad": 53
     },
     {
      "hora": "2026-12-25T10:00",
-     "probabilidad": 69
+     "probabilidad": 63
     },
     {
      "hora": "2026-12-25T11:00",
-     "probabilidad": 65
+     "probabilidad": 61
     }
    ]
   }
