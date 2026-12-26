@@ -1,33 +1,33 @@
 {
- "generado": "2026-12-26T21:30:55.862Z",
+ "generado": "2026-12-26T21:40:36.104Z",
  "lugares": [
   {
    "nombre": "Aeropuerto",
-   "usaRayos": true,
+   "usaRayos": false,
    "horas": [
     {
      "hora": "2026-12-26T17:00",
-     "probabilidad": 86
+     "probabilidad": 100
     },
     {
      "hora": "2026-12-26T18:00",
-     "probabilidad": 42
+     "probabilidad": 54
     },
     {
      "hora": "2026-12-26T19:00",
-     "probabilidad": 21
+     "probabilidad": 20
     },
     {
      "hora": "2026-12-26T20:00",
-     "probabilidad": 21
+     "probabilidad": 10
     },
     {
      "hora": "2026-12-26T21:00",
-     "probabilidad": 35
+     "probabilidad": 15
     },
     {
      "hora": "2026-12-26T22:00",
-     "probabilidad": 20
+     "probabilidad": 16
     }
    ]
   },
@@ -37,27 +37,27 @@
    "horas": [
     {
      "hora": "2026-12-26T17:00",
-     "probabilidad": 95
+     "probabilidad": 91
     },
     {
      "hora": "2026-12-26T18:00",
-     "probabilidad": 57
+     "probabilidad": 44
     },
     {
      "hora": "2026-12-26T19:00",
-     "probabilidad": 32
-    },
-    {
-     "hora": "2026-12-26T20:00",
      "probabilidad": 22
     },
     {
+     "hora": "2026-12-26T20:00",
+     "probabilidad": 19
+    },
+    {
      "hora": "2026-12-26T21:00",
-     "probabilidad": 33
+     "probabilidad": 29
     },
     {
      "hora": "2026-12-26T22:00",
-     "probabilidad": 19
+     "probabilidad": 18
     }
    ]
   },
@@ -67,23 +67,23 @@
    "horas": [
     {
      "hora": "2026-12-26T17:00",
-     "probabilidad": 94
+     "probabilidad": 91
     },
     {
      "hora": "2026-12-26T18:00",
-     "probabilidad": 56
+     "probabilidad": 43
     },
     {
      "hora": "2026-12-26T19:00",
-     "probabilidad": 31
+     "probabilidad": 22
     },
     {
      "hora": "2026-12-26T20:00",
-     "probabilidad": 20
+     "probabilidad": 18
     },
     {
      "hora": "2026-12-26T21:00",
-     "probabilidad": 32
+     "probabilidad": 29
     },
     {
      "hora": "2026-12-26T22:00",
