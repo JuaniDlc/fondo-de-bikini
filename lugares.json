@@ -1,25 +1,21 @@
 {
- "generado": "2026-12-27T22:50:28.770Z",
+ "generado": "2026-12-27T23:00:51.453Z",
  "lugares": [
   {
    "nombre": "Aeropuerto",
    "usaRayos": true,
    "horas": [
     {
-     "hora": "2026-12-27T18:00",
-     "probabilidad": 13
-    },
-    {
      "hora": "2026-12-27T19:00",
-     "probabilidad": 29
+     "probabilidad": 17
     },
     {
      "hora": "2026-12-27T20:00",
-     "probabilidad": 30
+     "probabilidad": 21
     },
     {
      "hora": "2026-12-27T21:00",
-     "probabilidad": 22
+     "probabilidad": 16
     },
     {
      "hora": "2026-12-27T22:00",
@@ -27,7 +23,11 @@
     },
     {
      "hora": "2026-12-27T23:00",
-     "probabilidad": 5
+     "probabilidad": 6
+    },
+    {
+     "hora": "2026-12-28T00:00",
+     "probabilidad": 4
     }
    ]
   },
@@ -36,20 +36,16 @@
    "usaRayos": true,
    "horas": [
     {
-     "hora": "2026-12-27T18:00",
-     "probabilidad": 45
-    },
-    {
      "hora": "2026-12-27T19:00",
-     "probabilidad": 56
+     "probabilidad": 38
     },
     {
      "hora": "2026-12-27T20:00",
-     "probabilidad": 48
+     "probabilidad": 36
     },
     {
      "hora": "2026-12-27T21:00",
-     "probabilidad": 22
+     "probabilidad": 16
     },
     {
      "hora": "2026-12-27T22:00",
@@ -58,6 +54,10 @@
     {
      "hora": "2026-12-27T23:00",
      "probabilidad": 5
+    },
+    {
+     "hora": "2026-12-28T00:00",
+     "probabilidad": 4
     }
    ]
   },
@@ -66,20 +66,16 @@
    "usaRayos": true,
    "horas": [
     {
-     "hora": "2026-12-27T18:00",
-     "probabilidad": 25
-    },
-    {
      "hora": "2026-12-27T19:00",
-     "probabilidad": 44
+     "probabilidad": 30
     },
     {
      "hora": "2026-12-27T20:00",
-     "probabilidad": 45
+     "probabilidad": 37
     },
     {
      "hora": "2026-12-27T21:00",
-     "probabilidad": 18
+     "probabilidad": 14
     },
     {
      "hora": "2026-12-27T22:00",
@@ -88,6 +84,10 @@
     {
      "hora": "2026-12-27T23:00",
      "probabilidad": 5
+    },
+    {
+     "hora": "2026-12-28T00:00",
+     "probabilidad": 4
     }
    ]
   }
