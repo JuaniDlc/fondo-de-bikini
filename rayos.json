@@ -1,9 +1,9 @@
 {
- "generado": "2026-12-27T22:50:20Z",
+ "generado": "2026-12-27T22:53:30Z",
  "minutos": 10,
- "archivos": 28,
+ "archivos": 29,
  "radio_km": 60,
- "rayos": 10,
+ "rayos": 7,
  "rayos_cerca": 0,
  "mas_cercano_km": 25.7,
  "rumbo": "noroeste",
@@ -16,7 +16,7 @@
   [
    26.4,
    332,
-   2
+   1
   ],
   [
    26.9,
@@ -26,12 +26,7 @@
   [
    28.7,
    324,
-   3
-  ],
-  [
-   29.4,
-   331,
-   1
+   2
   ],
   [
    33.2,
