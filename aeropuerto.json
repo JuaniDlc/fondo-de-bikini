@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-29T21:40:35.270Z",
- "hora": "2026-12-29T16:00",
+ "generado": "2026-12-29T22:00:39.303Z",
+ "hora": "2026-12-29T17:00",
  "lluvia_ahora": 0,
  "lluvia_3h": 0,
  "reportes": 12,
@@ -13,10 +13,10 @@
   "base": 7.741099,
   "vis": 9.21034,
   "sp": 4,
-  "sp_cambio_3h": 2,
-  "pres_cambio_3h": -3,
-  "u_m": -1.041889,
-  "v_m": -5.908847,
+  "sp_cambio_3h": 0,
+  "pres_cambio_3h": -2,
+  "u_m": -2.5,
+  "v_m": -4.330127,
   "tend_lluvia": 0
  },
  "lloviendo": null
