@@ -1,9 +1,9 @@
 {
- "generado": "2026-12-29T14:10:37.138Z",
+ "generado": "2026-12-29T14:20:27.298Z",
  "hora": "2026-12-29T09:00",
  "lluvia_ahora": 1,
  "lluvia_3h": 1,
- "reportes": 14,
+ "reportes": 15,
  "senales": {
   "vc": 0,
   "vc_3h": 1,
@@ -23,10 +23,10 @@
   "hora": "2026-12-29T10:00",
   "desde": "09:07",
   "senales": {
-   "vc": 0,
+   "vc": 1,
    "vc_3h": 1,
-   "ts": 0,
-   "cb": 0,
+   "ts": 1,
+   "cb": 1,
    "techo": 6.216606,
    "base": 6.216606,
    "vis": 6.908755,
