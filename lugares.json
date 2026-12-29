@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T08:10:26.755Z",
+ "generado": "2026-12-29T08:20:39.243Z",
  "lugares": [
   {
    "nombre": "Aeropuerto",
@@ -15,19 +15,19 @@
     },
     {
      "hora": "2026-12-29T06:00",
-     "probabilidad": 89
+     "probabilidad": 88
     },
     {
      "hora": "2026-12-29T07:00",
-     "probabilidad": 90
+     "probabilidad": 87
     },
     {
      "hora": "2026-12-29T08:00",
-     "probabilidad": 67
+     "probabilidad": 69
     },
     {
      "hora": "2026-12-29T09:00",
-     "probabilidad": 59
+     "probabilidad": 60
     }
    ]
   },
@@ -37,37 +37,7 @@
    "horas": [
     {
      "hora": "2026-12-29T04:00",
-     "probabilidad": 97
-    },
-    {
-     "hora": "2026-12-29T05:00",
-     "probabilidad": 95
-    },
-    {
-     "hora": "2026-12-29T06:00",
-     "probabilidad": 90
-    },
-    {
-     "hora": "2026-12-29T07:00",
-     "probabilidad": 90
-    },
-    {
-     "hora": "2026-12-29T08:00",
-     "probabilidad": 68
-    },
-    {
-     "hora": "2026-12-29T09:00",
-     "probabilidad": 60
-    }
-   ]
-  },
-  {
-   "nombre": "Lugar B",
-   "usaRayos": true,
-   "horas": [
-    {
-     "hora": "2026-12-29T04:00",
-     "probabilidad": 97
+     "probabilidad": 96
     },
     {
      "hora": "2026-12-29T05:00",
@@ -79,7 +49,7 @@
     },
     {
      "hora": "2026-12-29T07:00",
-     "probabilidad": 90
+     "probabilidad": 88
     },
     {
      "hora": "2026-12-29T08:00",
@@ -88,6 +58,36 @@
     {
      "hora": "2026-12-29T09:00",
      "probabilidad": 61
+    }
+   ]
+  },
+  {
+   "nombre": "Lugar B",
+   "usaRayos": true,
+   "horas": [
+    {
+     "hora": "2026-12-29T04:00",
+     "probabilidad": 96
+    },
+    {
+     "hora": "2026-12-29T05:00",
+     "probabilidad": 91
+    },
+    {
+     "hora": "2026-12-29T06:00",
+     "probabilidad": 86
+    },
+    {
+     "hora": "2026-12-29T07:00",
+     "probabilidad": 87
+    },
+    {
+     "hora": "2026-12-29T08:00",
+     "probabilidad": 68
+    },
+    {
+     "hora": "2026-12-29T09:00",
+     "probabilidad": 60
     }
    ]
   }
