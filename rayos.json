@@ -1,21 +1,16 @@
 {
- "generado": "2026-12-29T03:10:24Z",
+ "generado": "2026-12-29T03:19:11Z",
  "minutos": 10,
- "archivos": 29,
+ "archivos": 28,
  "radio_km": 60,
- "rayos": 3,
- "rayos_cerca": 3,
- "mas_cercano_km": 22.1,
+ "rayos": 1,
+ "rayos_cerca": 1,
+ "mas_cercano_km": 21.9,
  "rumbo": "sureste",
  "puntos": [
   [
    22.1,
    131,
-   2
-  ],
-  [
-   23.6,
-   135,
    1
   ]
  ],
