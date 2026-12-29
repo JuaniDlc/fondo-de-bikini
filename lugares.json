@@ -1,25 +1,21 @@
 {
- "generado": "2026-12-29T16:51:07.818Z",
+ "generado": "2026-12-29T17:00:30.883Z",
  "lugares": [
   {
    "nombre": "Aeropuerto",
    "usaRayos": true,
    "horas": [
     {
-     "hora": "2026-12-29T12:00",
-     "probabilidad": 95
-    },
-    {
      "hora": "2026-12-29T13:00",
-     "probabilidad": 84
+     "probabilidad": 86
     },
     {
      "hora": "2026-12-29T14:00",
-     "probabilidad": 54
+     "probabilidad": 59
     },
     {
      "hora": "2026-12-29T15:00",
-     "probabilidad": 34
+     "probabilidad": 38
     },
     {
      "hora": "2026-12-29T16:00",
@@ -28,6 +24,10 @@
     {
      "hora": "2026-12-29T17:00",
      "probabilidad": 18
+    },
+    {
+     "hora": "2026-12-29T18:00",
+     "probabilidad": 32
     }
    ]
   },
@@ -36,20 +36,16 @@
    "usaRayos": true,
    "horas": [
     {
-     "hora": "2026-12-29T12:00",
-     "probabilidad": 96
-    },
-    {
      "hora": "2026-12-29T13:00",
-     "probabilidad": 82
+     "probabilidad": 83
     },
     {
      "hora": "2026-12-29T14:00",
-     "probabilidad": 53
+     "probabilidad": 57
     },
     {
      "hora": "2026-12-29T15:00",
-     "probabilidad": 34
+     "probabilidad": 38
     },
     {
      "hora": "2026-12-29T16:00",
@@ -57,7 +53,11 @@
     },
     {
      "hora": "2026-12-29T17:00",
-     "probabilidad": 18
+     "probabilidad": 19
+    },
+    {
+     "hora": "2026-12-29T18:00",
+     "probabilidad": 32
     }
    ]
   },
@@ -66,20 +66,16 @@
    "usaRayos": true,
    "horas": [
     {
-     "hora": "2026-12-29T12:00",
-     "probabilidad": 92
-    },
-    {
      "hora": "2026-12-29T13:00",
      "probabilidad": 79
     },
     {
      "hora": "2026-12-29T14:00",
-     "probabilidad": 52
+     "probabilidad": 53
     },
     {
      "hora": "2026-12-29T15:00",
-     "probabilidad": 33
+     "probabilidad": 35
     },
     {
      "hora": "2026-12-29T16:00",
@@ -88,6 +84,10 @@
     {
      "hora": "2026-12-29T17:00",
      "probabilidad": 18
+    },
+    {
+     "hora": "2026-12-29T18:00",
+     "probabilidad": 32
     }
    ]
   }
