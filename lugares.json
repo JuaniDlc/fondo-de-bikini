@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T21:10:28.117Z",
+ "generado": "2026-12-30T21:20:32.283Z",
  "lugares": [
   {
    "nombre": "Aeropuerto",
@@ -7,27 +7,27 @@
    "horas": [
     {
      "hora": "2026-12-30T17:00",
-     "probabilidad": 75
+     "probabilidad": 81
     },
     {
      "hora": "2026-12-30T18:00",
-     "probabilidad": 59
+     "probabilidad": 76
     },
     {
      "hora": "2026-12-30T19:00",
-     "probabilidad": 57
-    },
-    {
-     "hora": "2026-12-30T20:00",
-     "probabilidad": 73
-    },
-    {
-     "hora": "2026-12-30T21:00",
      "probabilidad": 72
     },
     {
+     "hora": "2026-12-30T20:00",
+     "probabilidad": 77
+    },
+    {
+     "hora": "2026-12-30T21:00",
+     "probabilidad": 74
+    },
+    {
      "hora": "2026-12-30T22:00",
-     "probabilidad": 67
+     "probabilidad": 70
     }
    ]
   },
@@ -37,27 +37,27 @@
    "horas": [
     {
      "hora": "2026-12-30T17:00",
-     "probabilidad": 84
+     "probabilidad": 82
     },
     {
      "hora": "2026-12-30T18:00",
-     "probabilidad": 73
+     "probabilidad": 77
     },
     {
      "hora": "2026-12-30T19:00",
-     "probabilidad": 70
+     "probabilidad": 73
     },
     {
      "hora": "2026-12-30T20:00",
-     "probabilidad": 72
+     "probabilidad": 74
     },
     {
      "hora": "2026-12-30T21:00",
-     "probabilidad": 72
+     "probabilidad": 74
     },
     {
      "hora": "2026-12-30T22:00",
-     "probabilidad": 67
+     "probabilidad": 70
     }
    ]
   },
@@ -67,11 +67,11 @@
    "horas": [
     {
      "hora": "2026-12-30T17:00",
-     "probabilidad": 88
+     "probabilidad": 87
     },
     {
      "hora": "2026-12-30T18:00",
-     "probabilidad": 73
+     "probabilidad": 72
     },
     {
      "hora": "2026-12-30T19:00",
@@ -79,15 +79,15 @@
     },
     {
      "hora": "2026-12-30T20:00",
-     "probabilidad": 74
+     "probabilidad": 75
     },
     {
      "hora": "2026-12-30T21:00",
-     "probabilidad": 73
+     "probabilidad": 75
     },
     {
      "hora": "2026-12-30T22:00",
-     "probabilidad": 67
+     "probabilidad": 70
     }
    ]
   }
