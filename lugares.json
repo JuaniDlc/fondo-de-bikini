@@ -1,25 +1,21 @@
 {
- "generado": "2027-01-01T07:40:29.178Z",
+ "generado": "2027-01-01T08:00:26.279Z",
  "lugares": [
   {
    "nombre": "Aeropuerto",
    "usaRayos": true,
    "horas": [
     {
-     "hora": "2027-01-01T03:00",
-     "probabilidad": 100
-    },
-    {
      "hora": "2027-01-01T04:00",
-     "probabilidad": 77
+     "probabilidad": 74
     },
     {
      "hora": "2027-01-01T05:00",
-     "probabilidad": 34
+     "probabilidad": 30
     },
     {
      "hora": "2027-01-01T06:00",
-     "probabilidad": 9
+     "probabilidad": 8
     },
     {
      "hora": "2027-01-01T07:00",
@@ -28,6 +24,10 @@
     {
      "hora": "2027-01-01T08:00",
      "probabilidad": 3
+    },
+    {
+     "hora": "2027-01-01T09:00",
+     "probabilidad": 5
     }
    ]
   },
@@ -36,20 +36,16 @@
    "usaRayos": true,
    "horas": [
     {
-     "hora": "2027-01-01T03:00",
-     "probabilidad": 83
-    },
-    {
      "hora": "2027-01-01T04:00",
-     "probabilidad": 44
+     "probabilidad": 33
     },
     {
      "hora": "2027-01-01T05:00",
-     "probabilidad": 19
+     "probabilidad": 14
     },
     {
      "hora": "2027-01-01T06:00",
-     "probabilidad": 9
+     "probabilidad": 8
     },
     {
      "hora": "2027-01-01T07:00",
@@ -58,6 +54,10 @@
     {
      "hora": "2027-01-01T08:00",
      "probabilidad": 3
+    },
+    {
+     "hora": "2027-01-01T09:00",
+     "probabilidad": 5
     }
    ]
   },
@@ -66,28 +66,28 @@
    "usaRayos": true,
    "horas": [
     {
-     "hora": "2027-01-01T03:00",
-     "probabilidad": 83
-    },
-    {
      "hora": "2027-01-01T04:00",
-     "probabilidad": 43
+     "probabilidad": 29
     },
     {
      "hora": "2027-01-01T05:00",
-     "probabilidad": 19
+     "probabilidad": 14
     },
     {
      "hora": "2027-01-01T06:00",
-     "probabilidad": 10
+     "probabilidad": 7
     },
     {
      "hora": "2027-01-01T07:00",
-     "probabilidad": 5
+     "probabilidad": 4
     },
     {
      "hora": "2027-01-01T08:00",
      "probabilidad": 3
+    },
+    {
+     "hora": "2027-01-01T09:00",
+     "probabilidad": 5
     }
    ]
   }
