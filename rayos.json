@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T14:50:16Z",
+ "generado": "2027-01-01T15:00:21Z",
  "minutos": 10,
  "archivos": 28,
  "radio_km": 60,
@@ -9,7 +9,7 @@
  "rumbo": null,
  "puntos": [],
  "modelo": {
-  "hasta": "2027-01-01T09:50",
+  "hasta": "2027-01-01T10:00",
   "version": "todos-20s",
   "rayos_15_1h": 0.0,
   "rayos_30_1h": 0.0,
