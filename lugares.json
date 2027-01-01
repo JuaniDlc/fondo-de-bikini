@@ -1,32 +1,32 @@
 {
- "generado": "2027-01-01T11:50:26.860Z",
+ "generado": "2027-01-01T12:00:45.500Z",
  "lugares": [
   {
    "nombre": "Aeropuerto",
    "usaRayos": true,
    "horas": [
     {
-     "hora": "2027-01-01T07:00",
-     "probabilidad": 97
-    },
-    {
      "hora": "2027-01-01T08:00",
-     "probabilidad": 51
+     "probabilidad": 83
     },
     {
      "hora": "2027-01-01T09:00",
-     "probabilidad": 24
+     "probabilidad": 26
     },
     {
      "hora": "2027-01-01T10:00",
-     "probabilidad": 2
+     "probabilidad": 11
     },
     {
      "hora": "2027-01-01T11:00",
-     "probabilidad": 3
+     "probabilidad": 2
     },
     {
      "hora": "2027-01-01T12:00",
+     "probabilidad": 8
+    },
+    {
+     "hora": "2027-01-01T13:00",
      "probabilidad": 8
     }
    ]
@@ -36,16 +36,12 @@
    "usaRayos": true,
    "horas": [
     {
-     "hora": "2027-01-01T07:00",
-     "probabilidad": 4
-    },
-    {
      "hora": "2027-01-01T08:00",
-     "probabilidad": 4
+     "probabilidad": 3
     },
     {
      "hora": "2027-01-01T09:00",
-     "probabilidad": 4
+     "probabilidad": 3
     },
     {
      "hora": "2027-01-01T10:00",
@@ -53,10 +49,14 @@
     },
     {
      "hora": "2027-01-01T11:00",
-     "probabilidad": 3
+     "probabilidad": 2
     },
     {
      "hora": "2027-01-01T12:00",
+     "probabilidad": 8
+    },
+    {
+     "hora": "2027-01-01T13:00",
      "probabilidad": 8
     }
    ]
@@ -66,16 +66,12 @@
    "usaRayos": true,
    "horas": [
     {
-     "hora": "2027-01-01T07:00",
-     "probabilidad": 5
-    },
-    {
      "hora": "2027-01-01T08:00",
-     "probabilidad": 5
+     "probabilidad": 3
     },
     {
      "hora": "2027-01-01T09:00",
-     "probabilidad": 4
+     "probabilidad": 3
     },
     {
      "hora": "2027-01-01T10:00",
@@ -83,10 +79,14 @@
     },
     {
      "hora": "2027-01-01T11:00",
-     "probabilidad": 3
+     "probabilidad": 2
     },
     {
      "hora": "2027-01-01T12:00",
+     "probabilidad": 8
+    },
+    {
+     "hora": "2027-01-01T13:00",
      "probabilidad": 8
     }
    ]
