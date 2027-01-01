@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T12:40:35.022Z",
+ "generado": "2027-01-01T12:50:21.839Z",
  "lugares": [
   {
    "nombre": "Aeropuerto",
@@ -7,15 +7,15 @@
    "horas": [
     {
      "hora": "2027-01-01T08:00",
-     "probabilidad": 81
+     "probabilidad": 78
     },
     {
      "hora": "2027-01-01T09:00",
-     "probabilidad": 16
+     "probabilidad": 14
     },
     {
      "hora": "2027-01-01T10:00",
-     "probabilidad": 6
+     "probabilidad": 5
     },
     {
      "hora": "2027-01-01T11:00",
