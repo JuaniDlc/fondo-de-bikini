@@ -1,6 +1,6 @@
 {
- "generado": "2027-01-01T10:30:47.837Z",
- "hora": "2027-01-01T05:00",
+ "generado": "2027-01-01T11:00:32.668Z",
+ "hora": "2027-01-01T06:00",
  "lluvia_ahora": 0,
  "lluvia_3h": 0,
  "reportes": 10,
@@ -10,13 +10,13 @@
   "ts": 0,
   "cb": 0,
   "techo": 9.21044,
-  "base": 7.170888,
-  "vis": 9.21034,
+  "base": 6.216606,
+  "vis": 6.908755,
   "sp": 1,
   "sp_cambio_3h": 0,
-  "pres_cambio_3h": -1,
-  "u_m": -1.710101,
-  "v_m": -4.698463,
+  "pres_cambio_3h": 0,
+  "u_m": 0.520945,
+  "v_m": -2.954423,
   "tend_lluvia": 0
  },
  "lloviendo": null
