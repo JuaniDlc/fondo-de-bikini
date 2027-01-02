@@ -1,11 +1,11 @@
 {
- "generado": "2027-01-02T13:00:28.326Z",
- "hora": "2027-01-02T07:00",
+ "generado": "2027-01-02T13:07:20.189Z",
+ "hora": "2027-01-02T08:00",
  "lluvia_ahora": 0,
- "lluvia_3h": 1,
- "reportes": 10,
+ "lluvia_3h": 0,
+ "reportes": 11,
  "senales": {
-  "vc": 1,
+  "vc": 0,
   "vc_3h": 1,
   "ts": 0,
   "cb": 0,
@@ -15,8 +15,8 @@
   "sp": 1,
   "sp_cambio_3h": 0,
   "pres_cambio_3h": 2,
-  "u_m": 0.694593,
-  "v_m": 3.939231,
+  "u_m": 1.215537,
+  "v_m": 6.893654,
   "tend_lluvia": 0
  },
  "lloviendo": null
